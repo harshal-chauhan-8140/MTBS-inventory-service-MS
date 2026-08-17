@@ -20,7 +20,9 @@
    },
    "devDependencies": {
       "@eslint/js": "^10.0.1",
+      "@types/cookie-parser": "^1.4.10",
       "@types/express": "^5.0.6",
+      "@types/http-errors": "^2.0.5",
       "@types/jest": "^30.0.0",
       "@types/node": "^26.2.0",
       "@types/pg": "^8.21.0",
@@ -29,6 +31,7 @@
       "husky": "^9.1.7",
       "jest": "^30.4.2",
       "lint-staged": "^17.3.0",
+      "mock-jwks": "^3.3.5",
       "nodemon": "^3.1.14",
       "prettier": "3.9.6",
       "supertest": "^7.2.2",
@@ -45,11 +48,17 @@
       "*.{json,md,yml}": "prettier --write"
    },
    "dependencies": {
+      "cookie-parser": "^1.4.7",
       "cross-env": "^10.1.0",
       "dotenv": "^17.4.2",
       "express": "^5.2.1",
+      "express-jwt": "^8.5.1",
+      "express-validator": "^7.3.2",
+      "http-errors": "^2.0.1",
+      "jwks-rsa": "^4.1.0",
       "pg": "^8.23.0",
       "reflect-metadata": "^0.2.2",
-      "typeorm": "1.0.0"
+      "typeorm": "1.0.0",
+      "uuid": "^14.0.1"
    }
 }
