@@ -6,6 +6,11 @@ export enum UserRole {
   MOVIE_THEATER_OWNER = 'movie_theater_owner',
 }
 
+export enum SeatType {
+  STANDARD = 'standard',
+  RECLINER = 'recliner',
+}
+
 export interface AuthRequest extends Request {
   auth?: {
     sub: number;

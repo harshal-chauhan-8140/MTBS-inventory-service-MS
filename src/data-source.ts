@@ -3,6 +3,7 @@ import { DataSource } from 'typeorm';
 import { config } from './config/index.js';
 import { MovieTheater } from './modules/movieTheater/movieTheaterEntity.js';
 import { Screen } from './modules/screen/screenEntity.js';
+import { ScreenSeat } from './modules/screenSeat/screenSeatEntity.js';
 
 export const AppDataSource = new DataSource({
   type: 'postgres',
@@ -13,7 +14,7 @@ export const AppDataSource = new DataSource({
   database: config.DB_NAME,
   synchronize: true,
   logging: false,
-  entities: [MovieTheater, Screen],
+  entities: [MovieTheater, Screen, ScreenSeat],
   migrations: [],
   subscribers: [],
 });
