@@ -11,6 +11,12 @@ export interface AuthRequest extends Request {
     sub: number;
     email: string;
     role: string;
+    theaterIds?: number[];
     jti?: string;
   };
+}
+
+export interface DriverError {
+  code?: string;
+  driverError?: { code?: string };
 }

@@ -27,4 +27,6 @@ export const config = {
   DB_PASSWORD: requireEnv('DB_PASSWORD'),
   DB_NAME: requireEnv('DB_NAME'),
   JWKS_URI: requireEnv('JWKS_URI'),
+  USER_SERVICE_URL: requireEnv('USER_SERVICE_URL'),
+  INTERNAL_SERVICE_SECRET: requireEnv('INTERNAL_SERVICE_SECRET'),
 };

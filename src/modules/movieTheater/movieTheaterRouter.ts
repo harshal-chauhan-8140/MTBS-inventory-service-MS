@@ -6,6 +6,7 @@ import { MovieTheaterController } from './movieTheaterController.js';
 import createMovieTheaterValidator from './validators/createMovieTheaterValidator.js';
 import authenticate from '../../common/middlewares/authenticate.js';
 import { canAccess } from '../../common/middlewares/canAccess.js';
+import { validateRequest } from '../../common/middlewares/validateRequest.js';
 import { asyncWrapper } from '../../utils/wrapper.js';
 import { UserRole } from '../../types/index.js';
 
@@ -20,6 +21,7 @@ router.post(
   authenticate,
   canAccess([UserRole.ADMIN, UserRole.MOVIE_THEATER_OWNER]),
   createMovieTheaterValidator,
+  validateRequest,
   asyncWrapper(movieTheaterController.create.bind(movieTheaterController)),
 );
 
